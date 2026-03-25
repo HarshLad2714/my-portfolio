@@ -1,0 +1,110 @@
+<?php
+return [
+    'common' => [
+        'portfolio'             => 'Portfolio',
+        'connect'               => 'Connect',
+        'hl'                    => 'HL',
+        'hi'                    => 'Hi',
+        'tagline'               => 'Laravel · PHP · Leadership · Laravel Artisan · Speaker',
+        'sub_title'             => '10+ years shipping web products',
+        'location'              => 'Surat · India',
+        'projects'              => 'Projects',
+        'roles'                 => 'Roles',
+        'skills'                => 'Skills',
+        'browse_project'        => 'Browse projects',
+        'experience_timeline'   => 'Experience timeline',
+        'get_in_touch'          => 'Get in touch',
+        'email'                 => 'Email',
+        'location_title'        => 'Location',
+        'phone'                 => 'Phone',
+        'address'               => 'Address',
+        'duration'              => 'Duration',
+        'career'                => 'Career',
+        'teams'                 => 'Teams',  
+        'stack'                 => 'Stack',
+
+    ],
+
+    'about_us' => [
+        'about'                     => 'About',
+        'about_heading_title'       => 'Craft, clarity,',
+        'about_heading_sub_title'   => 'and shipping.',
+        'about_tag_line_title'      => 'Open to Laravel',
+        'about_tag_line_sub_title'  => 'leadership roles',
+        'glance_title'              => 'At a glance',
+        'core'                      => 'Core engineering',
+        'task_management'           => 'Tools & collaboration',
+        'deployment'                => 'Deployment & infrastructure',
+        'ai'                        => 'AI-assisted development',
+        'language'                  => 'Languages',
+        'hobby'                     => 'Beyond the keyboard',                
+    ],
+
+    'contact_us' => [
+        'contact'                     => 'Contact',
+        'contact_heading_title'       => 'Let’s build something solid',
+        'contact_heading_sub_title'   => 'Whether you need architecture input, Laravel delivery, or team leadership—send a note. I typically reply within one business day.',
+        'direct_title'                => 'Direct',
+        'tip_title'                   => 'Tip:',
+        'tip_content'                 => 'Share context (stack, timeline, team size) so we can reply with something useful—not just “hello.”',
+        'name_title'                  => 'Name',
+        'subject_title'               => 'Subject',
+        'message_title'               => 'Message',
+        'send_message_btn'            => 'Send message',
+    ],
+
+
+    'education' => [
+        'education'                     => 'Education',
+        'education_heading_title'       => 'Learning foundation',
+        'education_heading_sub_title'   => 'Formal training in information technology that underpins years of hands-on engineering and leadership.',
+        'degree_title'                  => 'Degree',
+        'publish_paper'                 => 'Published Paper',
+        'paper_title'                   => 'Multi Model Biometrics Data Retrieval Through: Big-Data',
+        'paper_sub_title'               => 'Published in IJTSRD (October 2018). This publication focuses on big-data driven biometric retrieval approaches.',
+        'paper_id'                      => 'Paper ID: IJTSRD15933',
+        'download_pdf_btn'              => 'Download PDF',
+    ],
+
+    'experience' => [
+        'experience'                     => 'Experience',
+        'experience_heading_sub_title'   => 'Roles focused on Laravel, PHP, APIs, and leading teams—from freelance foundations to team lead and project management.',
+        'years_field'                   => 'Years in the field',
+        'current_title'                 => 'Current',
+        'timeline'                      => 'Timeline',
+
+    ],
+
+    'home' => [
+        'home_location'                 => 'Surat — India',
+        'lets_talk'                     => 'Let’s talk',
+        'view_projects'                 => 'View projects',
+        'core_stack'                    => 'Core stack',
+        'focus_title'                   => 'Focus',
+        'backend_scale'                 => 'Backend that scales',
+        'backend_scale_sub_title'       => 'From schema design to queues and CI/CD, I help teams ship reliable Laravel systems.',
+        'leadership'                    => 'Leadership',
+        'delivery'                      => 'delivery',
+        'home_subtitle'                 => 'Planning, code review, mentorship, and client communication—end to end.',
+        'stack_title'                   => 'Stack',
+        'modern_ecosystem'              => 'Modern PHP ecosystem',
+        'home_tagline'                  => 'Laravel 5–12, Docker, Vue/React frontends, MySQL/PostgreSQL, AWS',
+        'digital_ocean'                 => 'DigitalOcean'
+    ],
+
+    'project' => [
+        'laravel_title'                 => 'Laravel',
+        'codeigniter_title'             => 'CodeIgniter',
+        'core_php_title'                => 'Core PHP',
+        'other_title'                   => 'Other stacks',
+        'selected_work'                 => 'Selected work',
+        'project_heading'               => 'A cross-section of products and platforms I have contributed to—spanning Laravel, CodeIgniter, Core PHP, and complementary front-end stacks.',
+        'project_shipped'               => 'Projects shipped',
+        'technology_group'              => 'Technology groups',
+        'laravel_group_tagline'         => 'APIs, dashboards, and full-stack apps on Laravel (often paired with Vue or React).',
+        'codeigniter_group_tagline'     => 'Legacy-friendly PHP builds, admin panels, and rapid CRUD-heavy products.',
+        'core_php_group_tagline'        => 'Custom PHP solutions where frameworks were not part of the stack.',
+        'other_group_tagline'           => 'Mixed stacks and specialized front-end pairings.',
+        'total_title'                   => 'Total'
+    ],
+];
